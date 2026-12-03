@@ -4,7 +4,7 @@
 This project analyzes **8,406 sales and order records** (2009–2012) using Microsoft Excel to uncover revenue drivers, regional profitability, and operational fulfillment bottlenecks, presented through an interactive **Executive Summary Dashboard**.
 
 ## Dashboard Preview
-![Executive Summary Dashboard](dashboard-screenshot.png)
+![Executive Summary Dashboard](Excel-Sales-Analysis-Dashboard%20Screeshot.png)
 
 ## Key Insights & Findings
 - **Top Profitable Region:** The **East Region** leads overall profitability at **₹369K**, followed closely by the **West Region** (**₹342K**), while the South Region trails at **₹232K**.
